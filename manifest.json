@@ -7,7 +7,7 @@
   "css": "style.css",
   "author": "platberlitz",
   "version": "6.1.4",
-  "homePage": "https://github.com/platberlitz/sillytavern-character-colors",
+  "homePage": "https://github.com/SillyBunnyTeam/SillyBunny-Dialogue-Colours",
   "description": "LLM or local DOM-only dialogue and thought coloring with auto-regex-install",
   "generate_interceptor": "DialogueColorsInterceptor"
 }
