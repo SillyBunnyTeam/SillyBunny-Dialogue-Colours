@@ -1,10 +1,3 @@
-> [!CAUTION]
-> # DEPRECATED - Updates are now in [Neconyan](https://github.com/platberlitz/Neconyan)
->
-> ### Dialogue Colors is built into [Neconyan](https://github.com/platberlitz/Neconyan) now, and all future updates happen there.
->
-> ### Since I no longer use vanilla SillyTavern, this standalone extension will no longer be maintained. Feel free to fork it if you want to keep it going for SillyTavern users.
-
 # Dialogue Colors
 
 A SillyTavern extension that gives each character's dialogue a consistent visual identity. Use the LLM engine to write persistent `<font color>` tags into chat text, or use the local DOM-only engine to color rendered dialogue without changing saved messages.
@@ -189,7 +182,7 @@ The two connection profiles cover different requests. **Colorize profile** is us
 ## Installation
 
 1. Open SillyTavern, then go to Extensions and choose Install Extension.
-2. Paste `https://github.com/platberlitz/sillytavern-character-colors`.
+2. Paste `https://github.com/SillyBunnyTeam/SillyBunny-Dialogue-Colours`.
 3. Click Install.
 
 ## Notes
